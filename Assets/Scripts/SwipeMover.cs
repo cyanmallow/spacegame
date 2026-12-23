@@ -4,7 +4,7 @@ using UnityEngine.Tilemaps;
 
 public class SwipeMover : MonoBehaviour
 {
-    [SerializeField] private Tilemap walls;
+    public Tilemap walls;
     [SerializeField] private float moveSpeed = 5f;
 
     Vector2 swipeStart;
