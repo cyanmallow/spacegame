@@ -46,10 +46,16 @@ public class SwipeMover : MonoBehaviour
     void Slide(Vector3Int dir)
     {
         Vector3Int cell = walls.WorldToCell(transform.position);
-        while (!walls.HasTile(cell + dir))
+        for (int i = 0; i < 100; i++)
+        {
+            if (walls.HasTile(cell + dir))
+            {
+                target = walls.GetCellCenterWorld(cell);
+                moving = true;
+                return;
+            }
             cell += dir;
-
-        target = walls.GetCellCenterWorld(cell);
-        moving = true;
+        }
+        Debug.LogWarning($"No wall {dir} of the player. Check the maze and Walls slot.");
     }
 }
