@@ -1,0 +1,25 @@
+.settings-overlay {
+    position: absolute;
+    left: 0; right: 0; top: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    align-items: center;
+    justify-content: center;
+}
+.settings-panel {
+    width: 420px;
+    padding: 24px;
+    background-color: rgb(250, 242, 228);
+    border-radius: 16px;
+}
+.settings-title {
+    font-size: 24px;
+    -unity-font-style: bold;
+    color: rgb(60, 50, 40);
+    margin-bottom: 16px;
+}
+.settings-panel Label { color: rgb(60, 50, 40); }
+.settings-panel Slider, .settings-panel Toggle { margin-bottom: 12px; }
+.settings-open {
+    position: absolute;
+    right: 16px; bottom: 16px;
+}

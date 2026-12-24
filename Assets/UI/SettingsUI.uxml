@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/settingsUS.uss?fileID=7433441132597879392&amp;guid=3adca6529427227448ec29f27e5d2970&amp;type=3#settingsUS" />
+    <ui:VisualElement name="SettingsOverlay" class="settings-overlay">
+        <ui:VisualElement class="settings-panel" style="background-image: url(&quot;project://database/Assets/Sprites/svg/05-panel.svg?fileID=7388822144124034973&amp;guid=1b888fdc76e6b98409f95659a412a725&amp;type=3#05-panel&quot;);">
+            <ui:Label text="Settings" class="settings-title" style="top: -10%;" />
+            <ui:Slider name="MusicSlider" label="Music" low-value="0" high-value="1" value="0.6" />
+            <ui:Slider name="SfxSlider" label="Sound effects" low-value="0" high-value="1" value="1" />
+            <ui:Toggle name="FullscreenToggle" label="Fullscreen" />
+            <ui:Button name="CloseButton" text="Close" class="seed-button" style="background-image: url(&quot;project://database/Assets/Sprites/svg/02-button-secondary.svg?fileID=7388822144124034973&amp;guid=dd92d71844f81eb4083db1fbf49aef11&amp;type=3#02-button-secondary&quot;); background-color: rgba(188, 188, 188, 0); width: 20%; align-self: center;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:Button name="SettingsButton" text="Settings" class="settings-open seed-button" style="left: 5%; top: 5%; right: auto; bottom: auto; background-image: url(&quot;project://database/Assets/Sprites/svg/05-panel.svg?fileID=7388822144124034973&amp;guid=1b888fdc76e6b98409f95659a412a725&amp;type=3#05-panel&quot;); background-color: rgba(188, 188, 188, 0); -unity-background-image-tint-color: rgb(255, 255, 255);" />
+</ui:UXML>
