@@ -1,0 +1,11 @@
+{
+"version":3,
+"commands":[
+{"yarnName":"hide","definitionName":"global::VNCommands.Hide","fileName":"spacegame\\Assets\\Scripts\\Yarn\\VNCommands.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":23,"character":16},"end":{"line":23,"character":20}},"parameters":[{"name":"target","type":"instance","subtype":"VNCommands","isParamsArray":false},{"name":"character","isParamsArray":false,"type":"string"}]},
+{"yarnName":"show","definitionName":"global::VNCommands.Show","fileName":"spacegame\\Assets\\Scripts\\Yarn\\VNCommands.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":17,"character":16},"end":{"line":17,"character":20}},"parameters":[{"name":"target","type":"instance","subtype":"VNCommands","isParamsArray":false},{"name":"character","isParamsArray":false,"type":"string"}]},
+{"yarnName":"sprite","definitionName":"global::VNCommands.Sprite","fileName":"spacegame\\Assets\\Scripts\\Yarn\\VNCommands.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":10,"character":16},"end":{"line":10,"character":22}},"parameters":[{"name":"target","type":"instance","subtype":"VNCommands","isParamsArray":false},{"name":"character","isParamsArray":false,"type":"string"},{"name":"emotion","isParamsArray":false,"type":"string"}],"documentation":"sprite commands"}
+],
+"functions":[
+
+]
+}
