@@ -15,8 +15,6 @@ public class LevelManager : MonoBehaviour
 
     public Level[] levels;
     [SerializeField] private SwipeMover player;
-    //public Transform planetPoint, starPoint;
-
     int currentLevel;
     bool changing;
 
@@ -25,6 +23,7 @@ public class LevelManager : MonoBehaviour
     {
         if (changing) return;
         await ChangeToLevel(i);
+        player.inMenu = false;
     }
     private async Awaitable ChangeToLevel(int i)
     {

@@ -10,10 +10,11 @@ public class SwipeMover : MonoBehaviour
     Vector2 swipeStart;
     Vector3 target;
     bool moving;
-
+    public bool inMenu = true;
 
     void Update()
     {
+        if (inMenu) { return; }
         if (moving)
         {
             transform.position = Vector3.MoveTowards(

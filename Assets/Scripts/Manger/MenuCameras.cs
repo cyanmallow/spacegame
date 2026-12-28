@@ -11,6 +11,8 @@ public class MenuCameras : MonoBehaviour
     UIDocument uIDocument;
     private Button startButton;
 
+    bool choosingStage;
+
     void Start()
     {
         uIDocument = GetComponent<UIDocument>();
@@ -25,7 +27,14 @@ public class MenuCameras : MonoBehaviour
     private async void OnStartButtonClicked()
     {
         // change to star cam
-        await ScreenFader.Instance.FadeThrough(() => Show(starCam));
+        //await ScreenFader.Instance.FadeThrough(() => Show(starCam));
+        // nah i feel like no fading to black would look better 
+        //Show(starCam);
+
+        // make it 2-way
+        choosingStage = !choosingStage;
+        Show(choosingStage ? starCam : planetCam);
+        startButton.text = choosingStage ? "Back" : "Start";
     }
 
     public void Play() => Show(playerCam);   // call while the screen is black
