@@ -12,6 +12,7 @@ public class SwipeMover : MonoBehaviour
     bool moving;
     public bool inMenu = true;
 
+
     void Update()
     {
         if (inMenu) { return; }

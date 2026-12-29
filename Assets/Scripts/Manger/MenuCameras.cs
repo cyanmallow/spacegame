@@ -1,7 +1,6 @@
 using UnityEngine;
 using Unity.Cinemachine;
 using UnityEngine.UIElements;
-using System;
 
 public class MenuCameras : MonoBehaviour
 {
