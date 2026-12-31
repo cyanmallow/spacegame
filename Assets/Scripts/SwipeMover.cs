@@ -7,6 +7,7 @@ public class SwipeMover : MonoBehaviour
     [SerializeField] private Tilemap walls;
     [SerializeField] private float moveSpeed = 5f;
 
+
     Vector2 swipeStart;
     Vector3 target;
     bool moving;
